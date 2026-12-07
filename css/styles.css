@@ -130,6 +130,25 @@ main img {
   max-width: 100%;
 }
 
+/* Hawaiian Alphabet Chart */
+.alphabet-chart {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+    max-width: 600px;
+    margin: 20px 0;
+}
+
+.alphabet-chart div {
+    background-color: #E8DDCC;
+    color: #4B4035;
+    padding: 18px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
 /* Culture page images */
 .culture-image {
   width: 100%;
