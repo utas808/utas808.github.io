@@ -130,6 +130,16 @@ main img {
   max-width: 100%;
 }
 
+/* Culture page images */
+.culture-image {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  display: block;
+  margin: 15px 0 25px;
+  border-radius: 10px;
+}
+
 /* General links */
 a {
   transition: color 0.2s ease;
