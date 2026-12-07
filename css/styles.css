@@ -5,9 +5,9 @@
 
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans serif;
+  font-family: Arial, Helvetica, sans-serif;
   background-color: #F5F0E6;
-  color: #4B4035
+  color: #4B4035;
   line-height: 1.7;
 }
 
@@ -32,7 +32,7 @@ header p {
 
 /* Navigation menu */
 nav {
-  background-color: #FFFFFF
+  background-color: #FFFFFF;
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
@@ -91,12 +91,12 @@ p {
   box-shadow: 0 3px 10px rgba(80, 60, 40, 0.06);
 }
 
-.topic card h3 {
+.topic-card h3 {
   margin-top: 0;
 }
 
 .topic-card a {
-  color: #6B523D
+  color: #6B523D;
   font-weight: bold;
 }
 
@@ -117,7 +117,7 @@ a {
 /* Footer */
 footer {
   background-color: #E8DDCC;
-  color: #5C4938
+  color: #5C4938;
   text-align: center;
   padding: 25px 15px;
   margin-top: 40px;
@@ -163,7 +163,7 @@ footer p {
   
 .island-grid {
   display: grid;
-  grid-template-columns: repeat(2, minimax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
   margin: 20px 0;
 }
